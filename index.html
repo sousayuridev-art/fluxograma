@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fluxograma de Onboarding - Farmácia Delirium</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc;
+        }
+        .flow-card {
+            background-color: white;
+            border-radius: 0.75rem;
+            padding: 1.5rem;
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+            border: 1px solid #e2e8f0;
+            transition: all 0.3s ease;
+        }
+        .flow-card:hover {
+            box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+            transform: translateY(-2px);
+        }
+        .arrow {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 1.5rem 0;
+            color: #64748b;
+        }
+        .arrow svg {
+            width: 2.5rem;
+            height: 2.5rem;
+        }
+        .tag {
+            display: inline-block;
+            padding: 0.25rem 0.75rem;
+            border-radius: 9999px;
+            font-weight: 500;
+            font-size: 0.875rem;
+        }
+        .tag-blue { background-color: #dbeafe; color: #1e40af; }
+        .tag-green { background-color: #dcfce7; color: #166534; }
+        .tag-amber { background-color: #fef3c7; color: #92400e; }
+        .tag-purple { background-color: #ede9fe; color: #5b21b6; }
+        .tag-red { background-color: #fee2e2; color: #991b1b; }
+        .pipedrive-update {
+            font-size: 0.8rem;
+            color: #475569;
+            margin-top: 1rem;
+            padding-left: 1rem;
+            border-left: 2px solid #cbd5e1;
+        }
+    </style>
+</head>
+<body class="p-4 sm:p-6 md:p-8">
+    <div class="max-w-7xl mx-auto">
+        <header class="text-center mb-10">
+            <h1 class="text-3xl sm:text-4xl font-bold text-slate-800">Fluxograma do Processo de Atendimento e Vendas</h1>
+            <p class="text-lg text-slate-600 mt-2">Farmácia de Manipulação Delirium</p>
+        </header>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-center mb-10">
+            <div class="flow-card">
+                <h3 class="font-semibold text-lg text-slate-700">Instagram (Bio)</h3>
+                <p class="text-sm text-slate-500">Link direciona para o WhatsApp.</p>
+                <span class="tag tag-blue mt-2">Etiqueta: #origem-bio</span>
+            </div>
+            <div class="flow-card">
+                <h3 class="font-semibold text-lg text-slate-700">Instagram (Direct)</h3>
+                <p class="text-sm text-slate-500">Contato manual inicial.</p>
+                <span class="tag tag-blue mt-2">Etiqueta: #origem-direct</span>
+            </div>
+            <div class="flow-card">
+                <h3 class="font-semibold text-lg text-slate-700">Anúncios (Meta Ads)</h3>
+                <p class="text-sm text-slate-500">Clique leva direto ao WhatsApp.</p>
+                <span class="tag tag-blue mt-2">Etiqueta: #origem-anuncio</span>
+            </div>
+        </div>
+
+        <div class="arrow">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 13.5 12 21m0 0-7.5-7.5M12 21V3" /></svg>
+        </div>
+
+        <div class="flow-card max-w-3xl mx-auto">
+            <h2 class="text-xl font-bold text-center text-slate-800 mb-4">🤖 Etapa 1: Triagem e Qualificação com IA (no ChatGuru)</h2>
+            <ul class="list-disc list-inside text-left text-slate-600 space-y-1">
+                <li>Saudação inicial e apresentação.</li>
+                <li>Coleta de dados do cliente (Nome, CPF, E-mail).</li>
+                <li>Solicitação da receita/compostos (aceita texto, PDF, imagem).</li>
+                <li>Organiza as informações e extrai o texto.</li>
+                <li>Gera resumo para o farmacêutico.</li>
+                <li><strong>Alerta "Cliente Quente"</strong> para leads rápidos e completos.</li>
+            </ul>
+            <div class="pipedrive-update">
+                <strong>Update Pipedrive:</strong> Criação de novo Negócio. Estágio: "Novo Contato (IA)". Preenche campos de origem e dados do cliente.
+            </div>
+        </div>
+
+        <div class="arrow">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 13.5 12 21m0 0-7.5-7.5M12 21V3" /></svg>
+        </div>
+
+        <div class="flow-card max-w-3xl mx-auto">
+            <h2 class="text-xl font-bold text-center text-slate-800 mb-4">🧑‍🔬 Etapa 2: Cotação Humana</h2>
+             <ul class="list-disc list-inside text-left text-slate-600 space-y-1">
+                <li>IA transfere a conversa para o farmacêutico.</li>
+                <li><strong>Sistema de Rodízio A/B/C</strong> é aplicado automaticamente pelo ChatGuru.</li>
+                <li>Farmacêutico recebe o resumo, analisa e realiza a cotação no sistema interno.</li>
+                <li>Insere o valor da cotação e devolve a conversa para o Vendedor.</li>
+            </ul>
+            <div class="pipedrive-update">
+                <strong>Update Pipedrive:</strong> Negócio move para "Aguardando Cotação". Campo "Valor Cotação Original" é preenchido.
+            </div>
+        </div>
+
+        <div class="arrow">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 13.5 12 21m0 0-7.5-7.5M12 21V3" /></svg>
+        </div>
+        
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-start">
+            <div class="flow-card">
+                <h2 class="text-xl font-bold text-center text-slate-800 mb-4">🙋‍♂️ Etapa 3: Negociação e Fechamento</h2>
+                 <ul class="list-disc list-inside text-left text-slate-600 space-y-1">
+                    <li>Vendedor recebe a conversa com a cotação pronta.</li>
+                    <li>Apresenta a proposta ao cliente.</li>
+                    <li>Negocia descontos e condições de pagamento.</li>
+                    <li><strong>Follow-up automático:</strong> Sistema envia lembretes se o cliente não responder em X horas/dias.</li>
+                    <li>Após o "sim", prepara resumo para o financeiro.</li>
+                </ul>
+                <div class="pipedrive-update">
+                    <strong>Update Pipedrive:</strong> Negócio move para "Proposta Enviada" e depois "Em Negociação".
+                </div>
+            </div>
+
+            <div class="flow-card border-red-200">
+                <h2 class="text-xl font-bold text-center text-red-800 mb-4">❌ Perda</h2>
+                 <ul class="list-disc list-inside text-left text-slate-600 space-y-1">
+                    <li>Se o cliente recusar ou não responder após os follow-ups.</li>
+                    <li>Vendedor marca a conversa como "Perdida".</li>
+                    <li>Opcional: IA pode enviar uma pesquisa de satisfação para entender o motivo.</li>
+                </ul>
+                <div class="pipedrive-update text-red-700 border-red-300">
+                    <strong>Update Pipedrive:</strong> Negócio movido para "Perdido". Motivo da perda é preenchido.
+                </div>
+            </div>
+        </div>
+
+        <div class="arrow">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 13.5 12 21m0 0-7.5-7.5M12 21V3" /></svg>
+        </div>
+
+        <div class="flow-card max-w-3xl mx-auto">
+            <h2 class="text-xl font-bold text-center text-slate-800 mb-4">💳 Etapa 4: Faturamento</h2>
+             <ul class="list-disc list-inside text-left text-slate-600 space-y-1">
+                <li>Vendedor transfere a conversa para o setor Financeiro.</li>
+                <li><strong>Regra de Fallback:</strong> Direciona para o Financeiro principal. Se estiver offline (ex: almoço), transfere para o Auxiliar.</li>
+                <li>Financeiro recebe resumo, gera link de pagamento/boleto e acompanha a liquidação.</li>
+            </ul>
+             <div class="pipedrive-update">
+                <strong>Update Pipedrive:</strong> Negócio move para "Aguardando Pagamento". Campos de valor final e desconto são atualizados.
+            </div>
+        </div>
+
+        <div class="arrow">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 13.5 12 21m0 0-7.5-7.5M12 21V3" /></svg>
+        </div>
+
+        <div class="flow-card max-w-3xl mx-auto border-green-200">
+            <h2 class="text-xl font-bold text-center text-green-800 mb-4">✅ Etapa 5: Venda Concluída</h2>
+             <ul class="list-disc list-inside text-left text-slate-600 space-y-1">
+                <li>Após confirmação do pagamento.</li>
+                <li>Financeiro informa o Vendedor.</li>
+                <li>Vendedor finaliza a conversa e agradece o cliente.</li>
+                <li>Pedido é enviado para a produção.</li>
+            </ul>
+             <div class="pipedrive-update text-green-700 border-green-300">
+                <strong>Update Pipedrive:</strong> Negócio movido para "Ganha".
+            </div>
+        </div>
+    </div>
+</body>
+</html>
